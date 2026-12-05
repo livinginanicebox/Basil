@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Basil for Spotify",
+  "version": "0.1.0",
+  "description": "Make the Spotify web player feel like yours with local themes and layout tweaks.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://open.spotify.com/*"],
+  "action": { "default_title": "Basil for Spotify", "default_popup": "popup.html" },
+  "content_scripts": [{
+    "matches": ["https://open.spotify.com/*"],
+    "js": ["settings.js", "content.js"],
+    "run_at": "document_start"
+  }]
+}
