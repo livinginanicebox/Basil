@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="popup.css"><title>Basil for Spotify</title></head>
+<body>
+  <main>
+    <header><div class="brand"><span class="mark" aria-hidden="true">✳</span><span>BASIL <small>FOR SPOTIFY</small></span></div><span class="version">WEB PLAYER</span></header>
+    <section class="intro"><div class="eyebrow"><span></span> YOUR SPACE, YOUR SOUND</div><h1>A little more<br><em>you.</em></h1><p>Make your listening space feel like home.</p></section>
+    <div class="divider"></div>
+    <section class="power-row"><div><h2>Make it yours</h2><p>Enable Basil on the web player</p></div><label class="switch"><input id="enabled" type="checkbox" aria-label="Enable Basil"><span></span></label></section>
+    <div class="divider"></div>
+    <section aria-labelledby="palette-title"><div class="section-head"><div><span class="index">01 / THE LOOK</span><h2 id="palette-title">Pick a palette</h2></div><span class="hint">LIVE PREVIEW ↗</span></div><div id="palettes" class="palettes" role="radiogroup" aria-label="Color palette"></div></section>
+    <section class="details" aria-labelledby="details-title"><div class="section-head"><div><span class="index">02 / THE DETAILS</span><h2 id="details-title">Fine tune</h2></div></div><div class="option"><div><strong>Soft corners</strong><p>Round out the edges</p></div><label class="switch"><input id="rounded" type="checkbox" aria-label="Soft corners"><span></span></label></div><div class="option"><div><strong>Compact tracklists</strong><p>Fit a little more on screen</p></div><label class="switch"><input id="compact" type="checkbox" aria-label="Compact tracklists"><span></span></label></div></section>
+    <footer><span>Made for your kind of listening.</span><button id="reset" type="button">Reset ↺</button></footer><p id="status" class="status" role="status" aria-live="polite"></p>
+  </main><script src="settings.js"></script><script src="popup.js"></script>
+</body></html>
